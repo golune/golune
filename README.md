@@ -1,6 +1,6 @@
 # golune
 
-Linux systems, terminal software, and whatever else seems worth writing.
+Linux systems, terminal software, and whatever else seems worth writing. Usually know enough to avoid getting lost.
 
 ## Languages
 
@@ -8,22 +8,19 @@ Linux systems, terminal software, and whatever else seems worth writing.
 - Rust — still learning
 - Zig — still learning
 - Go — still learning
-- Enough Linux knowledge to avoid being lost most of the time
 
 ## Projects
 
 ### [molune](https://github.com/golune/molune)
 
-A lightweight terminal file manager with mouse support, a desktop-inspired layout, mnemonic shortcuts, and automatic terminal colour inheritance. Built on Yazi.
+A lightweight terminal file manager with mouse support, a desktop-inspired layout, mnemonic shortcuts, and automatic terminal colour inheritance. Fork of [Yazi](https://github.com/sxyazi/yazi).
 
-Composition:
+Primary composition:
 
 - Rust: 90.7%
 - Lua: 7.6%
 - Shell: 0.8%
 - Python: 0.6%
-- Nix: 0.3%
-- PowerShell: 0%
 
 ### [contactme-publickey](https://github.com/golune/contactme-publickey)
 
