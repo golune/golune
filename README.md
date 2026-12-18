@@ -2,6 +2,9 @@
 
 Linux systems, terminal software, and whatever else seems worth writing. Usually know enough to avoid getting lost.
 
+[![@golune's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=golune&theme=0)](https://git-wrapped.com/2026/golune)
+
+
 ## Languages
 
 - Python
